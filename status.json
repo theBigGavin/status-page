@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:30:10.867Z",
+  "generated_at": "2026-12-10T07:52:19.029Z",
   "overall": "operational",
   "components": [
     {
@@ -10,19 +10,13 @@
       "url": "https://www.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 1191,
-      "last_check": "2026-12-09T18:30:12.567Z",
+      "latency_avg_ms": 338,
+      "last_check": "2026-12-10T07:52:19.434Z",
       "today_checks": [
         {
-          "t": "2026-12-09T04:43:16.698Z",
+          "t": "2026-12-10T07:52:19.434Z",
           "ok": true,
-          "latency_ms": 884,
-          "code": 200
-        },
-        {
-          "t": "2026-12-09T18:30:12.567Z",
-          "ok": true,
-          "latency_ms": 1498,
+          "latency_ms": 338,
           "code": 200
         }
       ],
@@ -35,19 +29,13 @@
       "url": "https://opc.hermes.cc.cd/api/token-stats",
       "status": "operational",
       "uptime_90d": 98.89,
-      "latency_avg_ms": 1284,
-      "last_check": "2026-12-09T18:30:12.695Z",
+      "latency_avg_ms": 405,
+      "last_check": "2026-12-10T07:52:19.585Z",
       "today_checks": [
         {
-          "t": "2026-12-09T04:43:17.766Z",
+          "t": "2026-12-10T07:52:19.585Z",
           "ok": true,
-          "latency_ms": 1878,
-          "code": 200
-        },
-        {
-          "t": "2026-12-09T18:30:12.695Z",
-          "ok": true,
-          "latency_ms": 689,
+          "latency_ms": 405,
           "code": 200
         }
       ],
@@ -60,19 +48,13 @@
       "url": "https://mrd.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 1424,
-      "last_check": "2026-12-09T18:30:13.088Z",
+      "latency_avg_ms": 828,
+      "last_check": "2026-12-10T07:52:20.009Z",
       "today_checks": [
         {
-          "t": "2026-12-09T04:43:17.657Z",
+          "t": "2026-12-10T07:52:20.009Z",
           "ok": true,
-          "latency_ms": 1767,
-          "code": 200
-        },
-        {
-          "t": "2026-12-09T18:30:13.088Z",
-          "ok": true,
-          "latency_ms": 1081,
+          "latency_ms": 828,
           "code": 200
         }
       ],
@@ -85,19 +67,13 @@
       "url": "https://www.hermes.cc.cd/blog/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 788,
-      "last_check": "2026-12-09T18:30:12.564Z",
+      "latency_avg_ms": 362,
+      "last_check": "2026-12-10T07:52:19.544Z",
       "today_checks": [
         {
-          "t": "2026-12-09T04:43:16.910Z",
+          "t": "2026-12-10T07:52:19.544Z",
           "ok": true,
-          "latency_ms": 1019,
-          "code": 200
-        },
-        {
-          "t": "2026-12-09T18:30:12.564Z",
-          "ok": true,
-          "latency_ms": 556,
+          "latency_ms": 362,
           "code": 200
         }
       ],
@@ -110,19 +86,13 @@
       "url": "https://api.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 96.67,
-      "latency_avg_ms": 1139,
-      "last_check": "2026-12-09T18:30:13.053Z",
+      "latency_avg_ms": 851,
+      "last_check": "2026-12-10T07:52:20.034Z",
       "today_checks": [
         {
-          "t": "2026-12-09T04:43:17.126Z",
+          "t": "2026-12-10T07:52:20.034Z",
           "ok": true,
-          "latency_ms": 1234,
-          "code": 404
-        },
-        {
-          "t": "2026-12-09T18:30:13.053Z",
-          "ok": true,
-          "latency_ms": 1044,
+          "latency_ms": 851,
           "code": 404
         }
       ],
@@ -130,13 +100,6 @@
     }
   ],
   "history_90d": {
-    "2026-09-11": {
-      "website": "operational",
-      "opc": "operational",
-      "mrd": "operational",
-      "blog": "operational",
-      "api": "operational"
-    },
     "2026-09-12": {
       "website": "operational",
       "opc": "operational",
@@ -754,6 +717,13 @@
       "api": "operational"
     },
     "2026-12-09": {
+      "website": "operational",
+      "opc": "operational",
+      "mrd": "operational",
+      "blog": "operational",
+      "api": "operational"
+    },
+    "2026-12-10": {
       "website": "operational",
       "opc": "operational",
       "mrd": "operational",
