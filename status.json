@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T07:29:36.834Z",
+  "generated_at": "2026-12-16T18:17:51.481Z",
   "overall": "operational",
   "components": [
     {
@@ -10,13 +10,19 @@
       "url": "https://www.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 809,
-      "last_check": "2026-12-16T07:29:37.883Z",
+      "latency_avg_ms": 633,
+      "last_check": "2026-12-16T18:17:51.947Z",
       "today_checks": [
         {
           "t": "2026-12-16T07:29:37.883Z",
           "ok": true,
           "latency_ms": 809,
+          "code": 200
+        },
+        {
+          "t": "2026-12-16T18:17:51.947Z",
+          "ok": true,
+          "latency_ms": 457,
           "code": 200
         }
       ],
@@ -29,13 +35,19 @@
       "url": "https://opc.hermes.cc.cd/api/token-stats",
       "status": "operational",
       "uptime_90d": 98.89,
-      "latency_avg_ms": 665,
-      "last_check": "2026-12-16T07:29:38.226Z",
+      "latency_avg_ms": 935,
+      "last_check": "2026-12-16T18:17:52.784Z",
       "today_checks": [
         {
           "t": "2026-12-16T07:29:38.226Z",
           "ok": true,
           "latency_ms": 665,
+          "code": 200
+        },
+        {
+          "t": "2026-12-16T18:17:52.784Z",
+          "ok": true,
+          "latency_ms": 1205,
           "code": 200
         }
       ],
@@ -48,13 +60,19 @@
       "url": "https://mrd.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 483,
-      "last_check": "2026-12-16T07:29:38.045Z",
+      "latency_avg_ms": 972,
+      "last_check": "2026-12-16T18:17:53.040Z",
       "today_checks": [
         {
           "t": "2026-12-16T07:29:38.045Z",
           "ok": true,
           "latency_ms": 483,
+          "code": 200
+        },
+        {
+          "t": "2026-12-16T18:17:53.040Z",
+          "ok": true,
+          "latency_ms": 1460,
           "code": 200
         }
       ],
@@ -67,13 +85,19 @@
       "url": "https://www.hermes.cc.cd/blog/",
       "status": "operational",
       "uptime_90d": 100,
-      "latency_avg_ms": 318,
-      "last_check": "2026-12-16T07:29:37.881Z",
+      "latency_avg_ms": 402,
+      "last_check": "2026-12-16T18:17:52.067Z",
       "today_checks": [
         {
           "t": "2026-12-16T07:29:37.881Z",
           "ok": true,
           "latency_ms": 318,
+          "code": 200
+        },
+        {
+          "t": "2026-12-16T18:17:52.067Z",
+          "ok": true,
+          "latency_ms": 485,
           "code": 200
         }
       ],
@@ -86,13 +110,19 @@
       "url": "https://api.hermes.cc.cd/",
       "status": "operational",
       "uptime_90d": 96.67,
-      "latency_avg_ms": 484,
-      "last_check": "2026-12-16T07:29:38.048Z",
+      "latency_avg_ms": 917,
+      "last_check": "2026-12-16T18:17:52.933Z",
       "today_checks": [
         {
           "t": "2026-12-16T07:29:38.048Z",
           "ok": true,
           "latency_ms": 484,
+          "code": 404
+        },
+        {
+          "t": "2026-12-16T18:17:52.933Z",
+          "ok": true,
+          "latency_ms": 1350,
           "code": 404
         }
       ],
